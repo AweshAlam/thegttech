@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GT Tech — Building Digital Experiences</title>
+    <meta
+      name="description"
+      content="GT Tech builds modern web, mobile and cloud solutions. Explore services, case studies, and get in touch."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="sr-only" href="#main">Skip to content</a>
+    <header>
+      <div class="container nav">
+        <div class="brand">
+          <div class="logo" aria-hidden="true">GT</div>
+          <span>GT Tech</span>
+        </div>
+        <nav class="nav-links" aria-label="primary">
+          <a href="#services">Services</a>
+          <a href="#projects">Work</a>
+          <a href="#about">About</a>
+          <a href="#blog">Blog</a>
+          <a href="#contact">Contact</a>
+          <a href="login.html">Login</a>
+        </nav>
+        <div style="display: flex; gap: 10px; align-items: center">
+          <button class="theme" id="themeToggle" aria-label="Toggle dark mode">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path
+                d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"
+                stroke="currentColor"
+                stroke-width="1.5"
+              />
+            </svg>
+            <span class="hide-sm">Theme</span>
+          </button>
+          <a class="btn btn-primary" href="#contact">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path d="M22 2L11 13" stroke="currentColor" stroke-width="1.6" />
+              <path
+                d="M22 2L15 22L11 13L2 9L22 2Z"
+                stroke="currentColor"
+                stroke-width="1.6"
+              />
+            </svg>
+            Start a Project
+          </a>
+          <button class="hamburger" id="hamburger" aria-label="Open menu">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path
+                d="M3 6h18M3 12h18M3 18h18"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="mobile hidden" id="mobileNav">
+        <a href="#services">Services</a>
+        <a href="#projects">Work</a>
+        <a href="about_us.html">About</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container">
+          <div>
+            <span class="badge">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <path
+                  d="M12 2v3M12 19v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M2 12h3M19 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                />
+              </svg>
+              We build delightful products
+            </span>
+            <h1>Design, build & scale modern software for the next decade</h1>
+            <p class="lead">
+              From idea to launch, GT Tech delivers full‑stack solutions for
+              web, mobile and cloud. Fast, accessible and secure by default.
+            </p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#services">Explore Services</a>
+              <a class="btn" href="#projects">See our Work</a>
+            </div>
+          </div>
+          <div>
+            <div class="hero-art" aria-hidden="true">
+              <div class="blob b1"></div>
+              <div class="blob b2"></div>
+              <div class="hero-grid"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="container logos" aria-label="Trusted by">
+          <div class="track">
+            <svg
+              width="92"
+              height="24"
+              viewBox="0 0 92 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <rect
+                width="92"
+                height="24"
+                rx="6"
+                fill="currentColor"
+                opacity=".06"
+              />
+            </svg>
+            <svg
+              width="92"
+              height="24"
+              viewBox="0 0 92 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <rect
+                width="92"
+                height="24"
+                rx="6"
+                fill="currentColor"
+                opacity=".06"
+              />
+            </svg>
+            <svg
+              width="92"
+              height="24"
+              viewBox="0 0 92 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <rect
+                width="92"
+                height="24"
+                rx="6"
+                fill="currentColor"
+                opacity=".06"
+              />
+            </svg>
+            <svg
+              width="92"
+              height="24"
+              viewBox="0 0 92 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <rect
+                width="92"
+                height="24"
+                rx="6"
+                fill="currentColor"
+                opacity=".06"
+              />
+            </svg>
+            <svg
+              width="92"
+              height="24"
+              viewBox="0 0 92 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <rect
+                width="92"
+                height="24"
+                rx="6"
+                fill="currentColor"
+                opacity=".06"
+              />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section id="services">
+        <div class="container">
+          <div class="section-head">
+            <h2>Services</h2>
+            <p class="muted">End‑to‑end product design & engineering</p>
+          </div>
+          <div class="grid grid-3">
+            <article class="card">
+              <span class="chip">UI/UX</span>
+              <h3>Product Design</h3>
+              <p class="muted">
+                Rapid prototyping, design systems, and user research to craft
+                experiences your users love.
+              </p>
+            </article>
+            <article class="card">
+              <span class="chip">Web</span>
+              <h3>Full‑Stack Development</h3>
+              <p class="muted">
+                React, Node, APIs, and databases with CI/CD and best‑in‑class
+                performance.
+              </p>
+            </article>
+            <article class="card">
+              <span class="chip">Cloud</span>
+              <h3>DevOps & Cloud</h3>
+              <p class="muted">
+                Kubernetes, serverless, and observability to scale reliably and
+                securely.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects / Case Studies -->
+      <section id="projects">
+        <div class="container">
+          <div class="section-head">
+            <h2>Recent Work</h2>
+            <p class="muted">A few projects we loved building</p>
+          </div>
+          <div class="grid projects">
+            <article class="project" aria-label="E‑commerce platform redesign">
+              <div class="media">E‑COM</div>
+              <div class="body">
+                <h3>E‑commerce platform</h3>
+                <p class="muted">
+                  +43% checkout conversion with a headless storefront and edge
+                  caching.
+                </p>
+                <div class="tags">
+                  <span class="chip">Next.js</span>
+                  <span class="chip">Edge</span>
+                  <span class="chip">A/B testing</span>
+                </div>
+              </div>
+            </article>
+            <article class="project" aria-label="Fintech mobile app">
+              <div class="media">FINTECH</div>
+              <div class="body">
+                <h3>Fintech mobile app</h3>
+                <p class="muted">
+                  Launched iOS/Android MVP in 8 weeks with secure auth and
+                  analytics.
+                </p>
+                <div class="tags">
+                  <span class="chip">React Native</span>
+                  <span class="chip">OAuth</span>
+                  <span class="chip">Amplitude</span>
+                </div>
+              </div>
+            </article>
+            <article class="project" aria-label="AI document processing">
+              <div class="media">AI DOCS</div>
+              <div class="body">
+                <h3>AI document processing</h3>
+                <p class="muted">
+                  Automated routing & extraction cut ops time by 67%.
+                </p>
+                <div class="tags">
+                  <span class="chip">Python</span>
+                  <span class="chip">Transformers</span>
+                  <span class="chip">GCP</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- About + Stats -->
+      <section id="about">
+        <div class="container">
+          <div class="section-head">
+            <h2>About GT Tech</h2>
+            <p class="muted">Small team. Senior talent. Big outcomes.</p>
+          </div>
+          <div class="stats">
+            <div class="stat">
+              <div class="num" data-counter="38">0</div>
+              <div class="muted">Projects shipped</div>
+            </div>
+            <div class="stat">
+              <div class="num" data-counter="12">0</div>
+              <div class="muted">Industries served</div>
+            </div>
+            <div class="stat">
+              <div class="num" data-counter="98">0</div>
+              <div class="muted">Client NPS</div>
+            </div>
+            <div class="stat">
+              <div class="num" data-counter="7">0</div>
+              <div class="muted">Years in business</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section>
+        <div class="container">
+          <div class="section-head">
+            <h2>What clients say</h2>
+            <div class="controls">
+              <button class="btn" id="prev" aria-label="Previous testimonial">
+                Prev
+              </button>
+              <button class="btn" id="next" aria-label="Next testimonial">
+                Next
+              </button>
+            </div>
+          </div>
+          <div class="carousel" aria-roledescription="carousel">
+            <div class="slides" id="slides">
+              <div class="testimonial">
+                <div class="quote">
+                  <div class="stars" aria-hidden="true">★★★★★</div>
+                  <p>
+                    “GT Tech felt like an extension of our team. They ship fast
+                    and sweat the details.”
+                  </p>
+                  <p class="muted">— Priya S., Product Lead</p>
+                </div>
+                <div class="quote">
+                  <div class="stars" aria-hidden="true">★★★★★</div>
+                  <p>
+                    “Outstanding results on time and under budget. Highly
+                    recommend.”
+                  </p>
+                  <p class="muted">— Daniel K., CTO</p>
+                </div>
+              </div>
+              <div class="testimonial">
+                <div class="quote">
+                  <div class="stars" aria-hidden="true">★★★★★</div>
+                  <p>“From discovery to launch, they nailed it.”</p>
+                  <p class="muted">— Aisha R., Founder</p>
+                </div>
+                <div class="quote">
+                  <div class="stars" aria-hidden="true">★★★★★</div>
+                  <p>“Perf and accessibility were top notch.”</p>
+                  <p class="muted">— Leo M., Engineering Manager</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Blog -->
+      <section id="blog">
+        <div class="container">
+          <div class="section-head">
+            <h2>From the blog</h2>
+            <a class="btn" href="#">View all</a>
+          </div>
+          <div class="grid blog">
+            <article class="post">
+              <div class="thumb" aria-hidden="true"></div>
+              <div class="body">
+                <h3>Design systems that scale</h3>
+                <p class="muted">
+                  How we build resilient UI kits for fast‑moving teams.
+                </p>
+              </div>
+            </article>
+            <article class="post">
+              <div class="thumb" aria-hidden="true"></div>
+              <div class="body">
+                <h3>Edge rendering in practice</h3>
+                <p class="muted">Lessons from moving a monolith to the edge.</p>
+              </div>
+            </article>
+            <article class="post">
+              <div class="thumb" aria-hidden="true"></div>
+              <div class="body">
+                <h3>Measuring what matters</h3>
+                <p class="muted">A pragmatic guide to product analytics.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section id="contact">
+        <div class="container">
+          <div class="cta">
+            <div>
+              <h2>Have a project in mind?</h2>
+              <p class="muted">
+                Tell us about your goals. We'll respond within 1 business day.
+              </p>
+            </div>
+            <form id="contactForm" aria-label="Contact form">
+              <label class="sr-only" for="name">Name</label>
+              <input
+                id="name"
+                name="name"
+                placeholder="Your name"
+                required
+                style="
+                  width: 100%;
+                  margin-bottom: 10px;
+                  padding: 12px 14px;
+                  border-radius: 12px;
+                  border: 1px solid var(--stroke);
+                  background: var(--bg-soft);
+                  color: var(--text);
+                "
+              />
+              <label class="sr-only" for="email">Email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="Email address"
+                required
+                style="
+                  width: 100%;
+                  margin-bottom: 10px;
+                  padding: 12px 14px;
+                  border-radius: 12px;
+                  border: 1px solid var(--stroke);
+                  background: var(--bg-soft);
+                  color: var(--text);
+                "
+              />
+              <label class="sr-only" for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="What are you building?"
+                required
+                style="
+                  width: 100%;
+                  margin-bottom: 10px;
+                  padding: 12px 14px;
+                  border-radius: 12px;
+                  border: 1px solid var(--stroke);
+                  background: var(--bg-soft);
+                  color: var(--text);
+                "
+              ></textarea>
+              <button class="btn btn-primary" type="submit">
+                Send message
+              </button>
+              <p
+                id="formStatus"
+                class="muted"
+                role="status"
+                aria-live="polite"
+                style="margin-top: 8px"
+              ></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container foot">
+        <div>
+          <div class="brand" style="margin-bottom: 8px">
+            <div class="logo">GT</div>
+            <span>GT Tech</span>
+          </div>
+          <p class="muted">
+            We design and build fast, accessible and secure digital products.
+          </p>
+        </div>
+        <nav>
+          <h4>Company</h4>
+          <a href="#about">About</a><br />
+          <a href="#blog">Blog</a><br />
+          <a href="#">Careers</a>
+        </nav>
+        <nav>
+          <h4>Services</h4>
+          <a href="#services">Product Design</a><br />
+          <a href="#services">Development</a><br />
+          <a href="#services">Cloud</a>
+        </nav>
+        <nav>
+          <h4>Contact</h4>
+          <a href="#contact">Get in touch</a><br />
+          <a href="mailto:hello@gttech.example">hello@gttech.example</a>
+        </nav>
+      </div>
+      <div class="container copyright">
+        © <span id="year"></span> GT Tech. All rights reserved.
+      </div>
+    </footer>
+
+    <script>
+      // Persisted theme
+      const prefersDark = window.matchMedia(
+        "(prefers-color-scheme: dark)"
+      ).matches;
+      const saved = localStorage.getItem("theme");
+      const theme = saved || (prefersDark ? "dark" : "light");
+      document.documentElement.dataset.theme = theme;
+
+      document.getElementById("themeToggle").addEventListener("click", () => {
+        const next =
+          document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+        document.documentElement.dataset.theme = next;
+        localStorage.setItem("theme", next);
+      });
+
+      // Mobile nav
+      const hamburger = document.getElementById("hamburger");
+      const mobileNav = document.getElementById("mobileNav");
+      hamburger.addEventListener("click", () => {
+        mobileNav.classList.toggle("hidden");
+        hamburger.setAttribute(
+          "aria-expanded",
+          mobileNav.classList.contains("hidden") ? "false" : "true"
+        );
+      });
+
+      // Smooth scroll
+      document.querySelectorAll('a[href^="#"]').forEach((a) =>
+        a.addEventListener("click", (e) => {
+          const id = a.getAttribute("href");
+          const target = document.querySelector(id);
+          if (target) {
+            e.preventDefault();
+            target.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+          if (!mobileNav.classList.contains("hidden"))
+            mobileNav.classList.add("hidden");
+        })
+      );
+
+      // Simple carousel
+      const slides = document.getElementById("slides");
+      let index = 0;
+      const next = document.getElementById("next");
+      const prev = document.getElementById("prev");
+      const total = slides.children.length;
+      function render() {
+        slides.style.transform = `translateX(${-index * 100}%)`;
+      }
+      next.addEventListener("click", () => {
+        index = (index + 1) % total;
+        render();
+      });
+      prev.addEventListener("click", () => {
+        index = (index - 1 + total) % total;
+        render();
+      });
+
+      // Animated counters
+      const counters = document.querySelectorAll("[data-counter]");
+      const obs = new IntersectionObserver(
+        (entries) => {
+          for (const e of entries) {
+            if (e.isIntersecting) {
+              const el = e.target;
+              const to = +el.dataset.counter;
+              let v = 0;
+              const dur = 900;
+              const start = performance.now();
+              function step(t) {
+                const p = Math.min((t - start) / dur, 1);
+                v = Math.floor(to * (0.1 + 0.9 * p * (2 - p))); // ease
+                el.textContent = v;
+                if (p < 1) requestAnimationFrame(step);
+              }
+              requestAnimationFrame(step);
+              obs.unobserve(el);
+            }
+          }
+        },
+        { threshold: 0.6 }
+      );
+      counters.forEach((c) => obs.observe(c));
+
+      // Contact form (demo)
+      const form = document.getElementById("contactForm");
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const status = document.getElementById("formStatus");
+        status.textContent = "Thanks! We'll be in touch shortly.";
+        form.reset();
+      });
+
+      // Year
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
